@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <path id="star" d="M0-31 7-10 29.5-9.6 11.2 3.6 18.2 25.1 0 12-18.2 25.1-11.2 3.6-29.5-9.6-7-10Z"/>
+    <clipPath id="left"><path d="M0 0H256V512H0Z"/></clipPath>
+    <clipPath id="right"><path d="M256 0H512V512H256Z"/></clipPath>
+    <g id="stars">
+      <use href="#star" x="128" y="112"/><use href="#star" x="128" y="208"/>
+      <use href="#star" x="128" y="304"/><use href="#star" x="128" y="400"/>
+      <use href="#star" x="256" y="64"/><use href="#star" x="256" y="160"/>
+      <use href="#star" x="256" y="256"/><use href="#star" x="256" y="352"/>
+      <use href="#star" x="256" y="448"/>
+      <use href="#star" x="384" y="112"/><use href="#star" x="384" y="208"/>
+      <use href="#star" x="384" y="304"/><use href="#star" x="384" y="400"/>
+    </g>
+  </defs>
+  <path fill="#fff" d="M0 0H512V512H0Z"/>
+  <path fill="#df152b" d="M256 0H512V512H256Z"/>
+  <use href="#stars" fill="#df152b" clip-path="url(#left)"/>
+  <use href="#stars" fill="#fff" clip-path="url(#right)"/>
+</svg>

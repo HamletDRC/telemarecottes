@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="440" viewBox="0 0 1400 440">
+  <g fill="#fff">
+    <text x="38" y="135" font-family="Arial, sans-serif" font-size="100" font-weight="700" letter-spacing="7">RESTAURANT</text>
+    <text x="32" y="365" font-family="Arial, sans-serif" font-size="205" font-weight="900" textLength="1336" lengthAdjust="spacingAndGlyphs">de la Creusaz</text>
+    <defs>
+      <path id="flower" d="M0-40 10-17 31-31 23-8 43 0 23 8 31 31 10 17 0 40-10 17-31 31-23 8-43 0-23-8-31-31-10-17Z"/>
+    </defs>
+    <use href="#flower" transform="translate(1030 100)"/>
+    <use href="#flower" transform="translate(1170 100)"/>
+    <use href="#flower" transform="translate(1310 100)"/>
+  </g>
+</svg>

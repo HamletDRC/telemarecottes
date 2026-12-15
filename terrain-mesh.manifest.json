@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "fingerprint": "f4232874f5671a27ae70b0c8719f7f40348e866d02edbc54ae174376df1c5177",
+  "sha256": "278db2159c7c8d6b9ff29d6fa177edb8f0897cfbcd5f299aa9fd9cb1e047422f",
+  "chunks": 728,
+  "bytes": 3126431,
+  "decodedBytes": 8625956,
+  "compression": "gzip",
+  "localBakedTriangles": 278062,
+  "detail": "Fine and medium local chunks are derived on demand from authoritative heights and baked grid lighting."
+}

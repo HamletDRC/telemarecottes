@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080e18" />
+    <meta name="description" content="An alpine freeride ski simulator on real Swiss terrain." />
+    <title>Setämies Ski Club - Alpine freeride</title>
+    <link rel="icon" type="image/svg+xml" href="/telemarecottes/favicon.svg" />
+    <link rel="preload" href="/telemarecottes/splash-alpenglow.webp" as="image" fetchpriority="high" />
+    <script type="module" crossorigin src="/telemarecottes/assets/index-CKiJEbQX.js"></script>
+    <link rel="stylesheet" crossorigin href="/telemarecottes/assets/index-BxMYAGvv.css">
+  </head>
+  <body class="splash-active">
+    <section id="splash-screen" class="splash-screen" data-state="loading" role="dialog" aria-modal="true" aria-labelledby="splash-title" aria-busy="true" tabindex="-1">
+      <img id="splash-art" class="splash-art" src="/telemarecottes/splash-alpenglow.webp" alt="" fetchpriority="high" />
+      <svg id="splash-scenery" class="splash-scenery" viewBox="0 0 1448 1086" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" hidden>
+        <image href="/telemarecottes/splash-background.webp" width="1448" height="1086" />
+        <line id="splash-cable-up" class="splash-cable" x1="-306" y1="-483.144" x2="1934" y2="1433.3" />
+        <g id="splash-car-up" class="splash-car splash-car-up">
+          <image href="/telemarecottes/splash-cabin.png" x="-41" y="-16" width="102" height="164" />
+        </g>
+        <image id="splash-tower" href="/telemarecottes/splash-tower.png" x="767" y="382" width="218" height="620" />
+        <line id="splash-cable-down" class="splash-cable" x1="-217" y1="-620.37" x2="2023" y2="1496.43" />
+        <g id="splash-car-down" class="splash-car splash-car-down">
+          <g transform="scale(.88)">
+            <image href="/telemarecottes/splash-cabin.png" x="-41" y="-16" width="102" height="164" />
+          </g>
+        </g>
+        <image id="splash-wheels" href="/telemarecottes/splash-wheels.png" x="767" y="382" width="218" height="142" />
+        <image id="splash-trees" href="/telemarecottes/splash-trees.png" width="1448" height="1086" />
+      </svg>
+      <div class="splash-shade" aria-hidden="true"></div>
+      <h1 id="splash-title" class="splash-title">Tele-<span>Marecottes</span></h1>
+      <div class="splash-controls">
+        <p id="splash-status" class="splash-status" role="status" aria-live="polite">Loading...</p>
+        <div id="splash-choices" class="splash-choices" data-progress="0">
+          <button id="splash-start" class="splash-start" data-activity="ski" type="button" disabled><span class="splash-face splash-face-base"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20108'%20aria-hidden='true'%20focusable='false'%20stroke='%23142b40'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='m8%2055%2015-9-2-16%2018-3%2010-15%2017%2010%2017-1-2%2020%2011%2010-6%2017%205%2018-22%208-14-7-21%207-10-12-17-7%208-11Z'%20fill='%2372dfec'%20stroke='%23fff9df'%20stroke-width='8'/%3e%3cpath%20d='m8%2055%2015-9-2-16%2018-3%2010-15%2017%2010%2017-1-2%2020%2011%2010-6%2017%205%2018-22%208-14-7-21%207-10-12-17-7%208-11Z'%20fill='%2372dfec'/%3e%3cpath%20d='m14%2050%2015%202m-18%207%2012%203'%20fill='none'%20stroke='white'%20stroke-width='4'/%3e%3ccircle%20cx='60'%20cy='28'%20r='9'%20fill='%23ffc48e'/%3e%3cpath%20d='M50%2025q1-14%2015-9%209%203%206%2013l-21-2Z'%20fill='%23fff5be'/%3e%3cpath%20d='m59%2026%2013%204-2%206-13-5Z'%20fill='%23194b70'%20stroke-width='2'/%3e%3cpath%20d='m51%2039-16%2020%2020%207%207-15Z'%20fill='%23ff8b50'/%3e%3cpath%20d='m39%2058%2026%2010-9%2014-10-3%206-9-19-4Z'%20fill='%23234f80'/%3e%3cpath%20d='m49%2044%2014%2010%2015-1m-32-7-10%204-8-4'%20fill='none'%20stroke='%23142b40'%20stroke-width='9'/%3e%3cpath%20d='m49%2044%2014%2010%2015-1'%20fill='none'%20stroke='%23ffb452'%20stroke-width='5'/%3e%3cpath%20d='m75%2053%205%2030m-50-36-8%2025'%20fill='none'%20stroke-width='2'/%3e%3cpath%20d='m32%2080%2041%2013q10%203%2013-3m-63-9%2025%209'%20fill='none'%20stroke='%23fff8dc'%20stroke-width='8'/%3e%3cpath%20d='m32%2080%2041%2013q10%203%2013-3m-63-9%2025%209'%20fill='none'%20stroke-width='3'/%3e%3cpath%20d='m80%2019%201%2017m-6-5%206%206%206-6'%20fill='none'%20stroke='%23ff7855'%20stroke-width='4'/%3e%3c/svg%3e" alt="" /><span>Ski</span></span><span class="splash-face splash-face-color" aria-hidden="true"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20108'%20aria-hidden='true'%20focusable='false'%20stroke='%23142b40'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='m8%2055%2015-9-2-16%2018-3%2010-15%2017%2010%2017-1-2%2020%2011%2010-6%2017%205%2018-22%208-14-7-21%207-10-12-17-7%208-11Z'%20fill='%2372dfec'%20stroke='%23fff9df'%20stroke-width='8'/%3e%3cpath%20d='m8%2055%2015-9-2-16%2018-3%2010-15%2017%2010%2017-1-2%2020%2011%2010-6%2017%205%2018-22%208-14-7-21%207-10-12-17-7%208-11Z'%20fill='%2372dfec'/%3e%3cpath%20d='m14%2050%2015%202m-18%207%2012%203'%20fill='none'%20stroke='white'%20stroke-width='4'/%3e%3ccircle%20cx='60'%20cy='28'%20r='9'%20fill='%23ffc48e'/%3e%3cpath%20d='M50%2025q1-14%2015-9%209%203%206%2013l-21-2Z'%20fill='%23fff5be'/%3e%3cpath%20d='m59%2026%2013%204-2%206-13-5Z'%20fill='%23194b70'%20stroke-width='2'/%3e%3cpath%20d='m51%2039-16%2020%2020%207%207-15Z'%20fill='%23ff8b50'/%3e%3cpath%20d='m39%2058%2026%2010-9%2014-10-3%206-9-19-4Z'%20fill='%23234f80'/%3e%3cpath%20d='m49%2044%2014%2010%2015-1m-32-7-10%204-8-4'%20fill='none'%20stroke='%23142b40'%20stroke-width='9'/%3e%3cpath%20d='m49%2044%2014%2010%2015-1'%20fill='none'%20stroke='%23ffb452'%20stroke-width='5'/%3e%3cpath%20d='m75%2053%205%2030m-50-36-8%2025'%20fill='none'%20stroke-width='2'/%3e%3cpath%20d='m32%2080%2041%2013q10%203%2013-3m-63-9%2025%209'%20fill='none'%20stroke='%23fff8dc'%20stroke-width='8'/%3e%3cpath%20d='m32%2080%2041%2013q10%203%2013-3m-63-9%2025%209'%20fill='none'%20stroke-width='3'/%3e%3cpath%20d='m80%2019%201%2017m-6-5%206%206%206-6'%20fill='none'%20stroke='%23ff7855'%20stroke-width='4'/%3e%3c/svg%3e" alt="" /><span>Ski</span></span></button>
+          <button id="splash-dine" class="splash-start" data-activity="dine" type="button" disabled><span class="splash-face splash-face-base"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20108'%20aria-hidden='true'%20focusable='false'%20stroke='%23142b40'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='m9%2046%2012-12-1-16%2020%202%2012-10%2015%2011%2017-1-1%2019%2010%2014-9%2016%204%2017-20%208-16-5-19%207-10-15-15-6%207-16Z'%20fill='%23ffb783'%20stroke='%23fff9df'%20stroke-width='8'/%3e%3cpath%20d='m9%2046%2012-12-1-16%2020%202%2012-10%2015%2011%2017-1-1%2019%2010%2014-9%2016%204%2017-20%208-16-5-19%207-10-15-15-6%207-16Z'%20fill='%23ffb783'/%3e%3cpath%20d='m28%2034%2022-16%2022%2016'%20fill='none'%20stroke='%23fff9df'%20stroke-width='9'/%3e%3cpath%20d='m28%2034%2022-16%2022%2016'%20fill='none'%20stroke='%23b94d50'%20stroke-width='4'/%3e%3ccircle%20cx='50'%20cy='61'%20r='22'%20fill='%23fffbed'/%3e%3ccircle%20cx='50'%20cy='61'%20r='14'%20fill='%23ffe2aa'%20stroke='%23da9c6f'%20stroke-width='2.5'/%3e%3cpath%20d='M17%2044v13q0%207%206%207t6-7V44m-6%200v41'%20fill='none'%20stroke='%23fff9df'%20stroke-width='7'/%3e%3cpath%20d='M17%2044v13q0%207%206%207t6-7V44m-6%200v41'%20fill='none'%20stroke-width='3'/%3e%3cpath%20d='M80%2044q-8%209-7%2021h7v20'%20fill='%23fffbed'%20stroke='%23fff9df'%20stroke-width='7'/%3e%3cpath%20d='M80%2044q-8%209-7%2021h7v20Z'%20fill='%23fffbed'%20stroke-width='3'/%3e%3cpath%20d='m44%2054-3%205'%20fill='none'%20stroke='white'%20stroke-width='4'/%3e%3cpath%20d='m14%2026%201%207m-5-3h9m65%2052%201%208m-5-4h9'%20fill='none'%20stroke='%23fff8d8'%20stroke-width='3'/%3e%3c/svg%3e" alt="" /><span>Dine</span></span><span class="splash-face splash-face-color" aria-hidden="true"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20108'%20aria-hidden='true'%20focusable='false'%20stroke='%23142b40'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='m9%2046%2012-12-1-16%2020%202%2012-10%2015%2011%2017-1-1%2019%2010%2014-9%2016%204%2017-20%208-16-5-19%207-10-15-15-6%207-16Z'%20fill='%23ffb783'%20stroke='%23fff9df'%20stroke-width='8'/%3e%3cpath%20d='m9%2046%2012-12-1-16%2020%202%2012-10%2015%2011%2017-1-1%2019%2010%2014-9%2016%204%2017-20%208-16-5-19%207-10-15-15-6%207-16Z'%20fill='%23ffb783'/%3e%3cpath%20d='m28%2034%2022-16%2022%2016'%20fill='none'%20stroke='%23fff9df'%20stroke-width='9'/%3e%3cpath%20d='m28%2034%2022-16%2022%2016'%20fill='none'%20stroke='%23b94d50'%20stroke-width='4'/%3e%3ccircle%20cx='50'%20cy='61'%20r='22'%20fill='%23fffbed'/%3e%3ccircle%20cx='50'%20cy='61'%20r='14'%20fill='%23ffe2aa'%20stroke='%23da9c6f'%20stroke-width='2.5'/%3e%3cpath%20d='M17%2044v13q0%207%206%207t6-7V44m-6%200v41'%20fill='none'%20stroke='%23fff9df'%20stroke-width='7'/%3e%3cpath%20d='M17%2044v13q0%207%206%207t6-7V44m-6%200v41'%20fill='none'%20stroke-width='3'/%3e%3cpath%20d='M80%2044q-8%209-7%2021h7v20'%20fill='%23fffbed'%20stroke='%23fff9df'%20stroke-width='7'/%3e%3cpath%20d='M80%2044q-8%209-7%2021h7v20Z'%20fill='%23fffbed'%20stroke-width='3'/%3e%3cpath%20d='m44%2054-3%205'%20fill='none'%20stroke='white'%20stroke-width='4'/%3e%3cpath%20d='m14%2026%201%207m-5-3h9m65%2052%201%208m-5-4h9'%20fill='none'%20stroke='%23fff8d8'%20stroke-width='3'/%3e%3c/svg%3e" alt="" /><span>Dine</span></span></button>
+          <button id="splash-tour" class="splash-start" data-activity="tour" type="button" disabled><span class="splash-face splash-face-base"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20108'%20aria-hidden='true'%20focusable='false'%20stroke='%23142b40'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='m8%2067%2011-15-4-17%2020-5%209-17%2019%207%2019-4%201%2020%2010%2012-10%2016%205%2020-20%208-17-5-20%208-9-15Z'%20fill='%23d8ed75'%20stroke='%23fff9df'%20stroke-width='8'/%3e%3cpath%20d='m8%2067%2011-15-4-17%2020-5%209-17%2019%207%2019-4%201%2020%2010%2012-10%2016%205%2020-20%208-17-5-20%208-9-15Z'%20fill='%23d8ed75'/%3e%3ccircle%20cx='58'%20cy='27'%20r='8'%20fill='%23ffc48e'/%3e%3cpath%20d='M49%2025q-1-13%2012-12%209%201%208%2013Z'%20fill='%23ff8b50'/%3e%3cpath%20d='m58%2026%2011%201-1%206-11-2Z'%20fill='%23194b70'%20stroke-width='2'/%3e%3cpath%20d='m47%2038-9%2021%2018%202%209-19Z'%20fill='%234abeb4'/%3e%3cpath%20d='m43%2036-9-3-10%2022%2011%207Z'%20fill='%23ff975c'/%3e%3cpath%20d='m39%2059-15%2019%208%205%2013-16%209%201-4%2010%209%202%209-18-11-6Z'%20fill='%23244e7a'/%3e%3cpath%20d='m58%2042%2013%208%2010-7m-37-1-7%206-12-1'%20fill='none'%20stroke='%23142b40'%20stroke-width='8'/%3e%3cpath%20d='m58%2042%2013%208%2010-7'%20fill='none'%20stroke='%234abeb4'%20stroke-width='4'/%3e%3cpath%20d='m80%2044-1%2029m-53-26-8%2035'%20fill='none'%20stroke-width='2'/%3e%3cpath%20d='m13%2091%2033-13q5-2%206-7m-12%2018%2036-15q6-3%206-7'%20fill='none'%20stroke='%23fff8dc'%20stroke-width='8'/%3e%3cpath%20d='m13%2091%2033-13q5-2%206-7m-12%2018%2036-15q6-3%206-7'%20fill='none'%20stroke-width='3'/%3e%3cpath%20d='m75%2029%2012-13m-12%200h12v13'%20fill='none'%20stroke='%23ff7855'%20stroke-width='4'/%3e%3cpath%20d='m15%2020%201%208m-5-4h9'%20fill='none'%20stroke='white'%20stroke-width='3'/%3e%3c/svg%3e" alt="" /><span>Tour</span></span><span class="splash-face splash-face-color" aria-hidden="true"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20108'%20aria-hidden='true'%20focusable='false'%20stroke='%23142b40'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3cpath%20d='m8%2067%2011-15-4-17%2020-5%209-17%2019%207%2019-4%201%2020%2010%2012-10%2016%205%2020-20%208-17-5-20%208-9-15Z'%20fill='%23d8ed75'%20stroke='%23fff9df'%20stroke-width='8'/%3e%3cpath%20d='m8%2067%2011-15-4-17%2020-5%209-17%2019%207%2019-4%201%2020%2010%2012-10%2016%205%2020-20%208-17-5-20%208-9-15Z'%20fill='%23d8ed75'/%3e%3ccircle%20cx='58'%20cy='27'%20r='8'%20fill='%23ffc48e'/%3e%3cpath%20d='M49%2025q-1-13%2012-12%209%201%208%2013Z'%20fill='%23ff8b50'/%3e%3cpath%20d='m58%2026%2011%201-1%206-11-2Z'%20fill='%23194b70'%20stroke-width='2'/%3e%3cpath%20d='m47%2038-9%2021%2018%202%209-19Z'%20fill='%234abeb4'/%3e%3cpath%20d='m43%2036-9-3-10%2022%2011%207Z'%20fill='%23ff975c'/%3e%3cpath%20d='m39%2059-15%2019%208%205%2013-16%209%201-4%2010%209%202%209-18-11-6Z'%20fill='%23244e7a'/%3e%3cpath%20d='m58%2042%2013%208%2010-7m-37-1-7%206-12-1'%20fill='none'%20stroke='%23142b40'%20stroke-width='8'/%3e%3cpath%20d='m58%2042%2013%208%2010-7'%20fill='none'%20stroke='%234abeb4'%20stroke-width='4'/%3e%3cpath%20d='m80%2044-1%2029m-53-26-8%2035'%20fill='none'%20stroke-width='2'/%3e%3cpath%20d='m13%2091%2033-13q5-2%206-7m-12%2018%2036-15q6-3%206-7'%20fill='none'%20stroke='%23fff8dc'%20stroke-width='8'/%3e%3cpath%20d='m13%2091%2033-13q5-2%206-7m-12%2018%2036-15q6-3%206-7'%20fill='none'%20stroke-width='3'/%3e%3cpath%20d='m75%2029%2012-13m-12%200h12v13'%20fill='none'%20stroke='%23ff7855'%20stroke-width='4'/%3e%3cpath%20d='m15%2020%201%208m-5-4h9'%20fill='none'%20stroke='white'%20stroke-width='3'/%3e%3c/svg%3e" alt="" /><span>Tour</span></span></button>
+        </div>
+        <p id="splash-warning" class="splash-warning" role="status" hidden></p>
+        <p id="splash-slow" class="splash-slow" role="status" hidden>Still preparing the mountain. You can wait or reload to try again.</p>
+        <div id="fatal-error" class="fatal-error" role="alert" hidden></div>
+        <button id="splash-reload" class="splash-reload" type="button" hidden>Reload</button>
+      </div>
+      <button id="splash-motion" class="splash-motion" type="button" aria-label="Play animation" aria-controls="splash-scenery" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path class="splash-motion-play" d="M8 5v14l11-7Z" />
+          <path class="splash-motion-pause" d="M6 5h4v14H6ZM14 5h4v14h-4Z" />
+        </svg>
+      </button>
+    </section>
+    <div id="app" inert aria-hidden="true">
+      <header class="site-header">
+        <a class="brand" href="./" aria-label="Setämies Ski Club home">
+          <svg class="brand-mark" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+            <path d="M5 32 17 10l7 12 4-7 10 17H5Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="m13 19 4 4 4-4M25 21l3 3 3-3" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="32" cy="8" r="3" fill="currentColor"/>
+          </svg>
+          <span>Setämies<span class="brand-sub">SKI CLUB</span></span>
+        </a>
+        <span class="mobile-location">Les Marécottes</span>
+        <div class="header-actions">
+          <button class="utility-button rewards-button" id="achievements-open" type="button" aria-label="Achievements" aria-haspopup="dialog" aria-controls="achievements" title="Achievements">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path class="reward-ribbon" d="m10 19-3 10 6-2 3 3 3-10m3-1 3 10-6-2-3 3" stroke-linejoin="round"/><circle class="reward-seal" cx="16" cy="13" r="10"/><path d="m16 6 2 4 4.5.7-3.2 3.2.7 4.5-4-2.1-4 2.1.7-4.5-3.2-3.2L14 10l2-4Z" fill="currentColor" stroke="none"/><path d="m27 2 .8 2.2L30 5l-2.2.8L27 8l-.8-2.2L24 5l2.2-.8L27 2Z" fill="currentColor" stroke="none"/></svg>
+          </button>
+          <details id="camera-menu" class="header-menu">
+            <summary id="camera-toggle" class="utility-button" aria-label="Camera view: Chase" title="Camera view: Chase">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 5h8l2 3h3v12H3V8h3l2-3Z" stroke-linejoin="round"/><circle cx="12" cy="14" r="4"/></svg>
+            </summary>
+            <div class="menu-content zoom-controls" role="group" aria-label="Camera view">
+              <button id="camera-far" type="button" aria-pressed="false" aria-controls="scene" title="Full resort, including the gondola and top lift">Resort</button>
+              <button id="camera-mid" type="button" aria-pressed="false" aria-controls="scene" title="Upper mountain">Route</button>
+              <button id="camera-close" type="button" aria-pressed="true" aria-controls="scene" title="Third-person skiing and first-person chairlift rides">Chase</button>
+            </div>
+          </details>
+          <button class="utility-button" id="pause" aria-label="Pause outing" title="Pause (Escape)" aria-keyshortcuts="Escape">Ⅱ</button>
+          <details id="session-menu" class="header-menu">
+            <summary class="utility-button" aria-label="Open menu" title="Menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg>
+            </summary>
+            <div class="menu-content">
+              <button id="help-open" type="button">How to play</button>
+              <button id="statistics-open" type="button">Statistics</button>
+              <button id="restart" type="button">Restart outing</button>
+              <details class="friends-panel">
+                <summary>Crew <span>5 simulated riders</span></summary>
+                <div class="friends-roster" id="friends-roster"></div>
+                <p class="menu-note">Local simulation, not online players.</p>
+              </details>
+            </div>
+          </details>
+        </div>
+      </header>
+
+      <main>
+        <section id="mountain" class="resort" aria-label="Interactive ski simulator">
+          <div class="scene-wrap">
+            <canvas id="scene" role="img" tabindex="0" aria-describedby="camera-hint" aria-label="Les Marécottes elevation map showing mapped pistes and lifts, your orange skier, and five simulated friends. In Far and Mid views, drag or focus this map and use arrow keys to pan. Use A and D to steer while the map is focused."></canvas>
+            <div class="scene-grain" aria-hidden="true"></div>
+            <div class="resort-label">
+              <h1>Les Marécottes</h1>
+              <p id="course-name">Summit</p>
+            </div>
+            <span id="camera-hint" class="visually-hidden">Third person · A / D carve · Hold W to push below 30 km/h; tuck at or above 30 km/h only grounded on piste within 60 degrees of local downhill, with no active stroke · S brakes only with resolved steering within 0.10 of neutral</span>
+            <div class="run-telemetry" aria-label="Current run telemetry">
+              <div><span>RUN TIME</span><strong id="run-time">00:00</strong></div>
+              <div><span>VERTICAL</span><strong><span id="vertical-drop">0</span><small> m</small></strong></div>
+              <div><span>RUNS</span><strong id="runs">00</strong></div>
+              <div><span>SKIED</span><strong><span id="course-length">0.00</span><small> km</small></strong></div>
+            </div>
+            <div class="route-radar">
+              <div><span>TO LIFT</span><span><span id="distance-left">2.12</span> KM DIRECT</span></div>
+              <canvas id="route-map" width="180" height="150" role="img" aria-label="Mapped pistes, your lime position marker, and the white lift-base marker"></canvas>
+              <small><i></i> YOU <span class="lift-marker"></span> LIFT</small>
+            </div>
+            <div id="energy-panel" class="energy-panel" role="group" aria-label="Energy and refueling">
+              <div class="energy-status">
+                <label for="energy">ENERGY <strong id="energy-value">100%</strong></label>
+                <meter id="energy" min="0" max="100" low="26" high="60" optimum="100" value="100" aria-label="Energy" aria-describedby="energy-hint">100%</meter>
+                <span id="energy-hint" class="visually-hidden">Steer right to the La Creusaz hut near the mid-lift to refill.</span>
+              </div>
+              <div id="boost-control" class="boost-control">
+                <button id="boost-energy" class="velo-can" aria-label="Velo Boost" aria-describedby="boost-status" title="Velo Boost: refill energy">
+                  <span class="velo-art" aria-hidden="true">
+                    <span class="velo-brand">VELO</span>
+                    <span class="velo-caption">BOOST</span>
+                    <span class="velo-dots"><i></i><i></i><i></i></span>
+                  </span>
+                </button>
+                <span id="boosts-left" aria-hidden="true">3</span>
+                <span id="boost-status" class="visually-hidden" aria-live="polite">3 boosts left today; refresh restores all three</span>
+              </div>
+            </div>
+            <div class="thumb-controls" role="group" aria-label="Two-thumb touch controls">
+              <div class="thumb-group">
+                <div id="touring-left-guide" class="touring-hand-guide" aria-hidden="true" hidden>
+                  <span class="touring-arrow" data-direction="up"></span><span class="touring-key-hint">W ↑<br>S ↓</span>
+                </div>
+                <div id="camera-thumb" class="thumb-pad" role="group" aria-labelledby="camera-thumb-label" aria-describedby="thumb-help">
+                  <span class="thumb-cross" aria-hidden="true"></span>
+                  <span class="thumb-knob" aria-hidden="true"></span>
+                </div>
+                <span class="thumb-label" id="camera-thumb-label">CAMERA</span>
+              </div>
+              <div class="thumb-group" id="direction-thumb-group">
+                <div id="touring-right-guide" class="touring-hand-guide" aria-hidden="true" hidden>
+                  <span class="touring-arrow" data-direction="down"></span><span class="touring-key-hint">O ↑<br>L ↓</span>
+                </div>
+                <div id="direction-thumb" class="thumb-pad" role="group" aria-labelledby="direction-thumb-label" aria-describedby="thumb-help">
+                  <svg class="thumb-speed-targets" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <defs><clipPath id="thumb-speed-radius"><circle cx="50" cy="50" r="30"/></clipPath></defs>
+                    <g clip-path="url(#thumb-speed-radius)">
+                      <rect x="42.5" y="20" width="15" height="7.5"/>
+                      <rect x="42.5" y="72.5" width="15" height="7.5"/>
+                    </g>
+                  </svg>
+                  <span class="thumb-cross" aria-hidden="true"></span>
+                  <span class="thumb-knob" aria-hidden="true"></span>
+                </div>
+                <span class="thumb-label" id="direction-thumb-label">DIRECTION</span>
+              </div>
+            </div>
+            <div id="toast" class="toast" role="status" hidden></div>
+            <section id="energy-empty" class="energy-empty" aria-labelledby="energy-empty-title" hidden>
+              <div class="energy-empty-copy">
+                <img class="energy-empty-burst" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20350%20140'%20aria-hidden='true'%20focusable='false'%3e%3cpath%20d='m8%2038%2044-4L37%2013l62%2010L126%203l37%2017%2065-15-3%2022%2072-10-20%2028%2032%2019-26%2020%2022%2029-62-4%203%2024-61-12-40%2017-35-17-68%209%2018-29L9%2099l22-30Z'%20transform='translate(5%204)'%20fill='%23f39572'/%3e%3cpath%20d='m8%2038%2044-4L37%2013l62%2010L126%203l37%2017%2065-15-3%2022%2072-10-20%2028%2032%2019-26%2020%2022%2029-62-4%203%2024-61-12-40%2017-35-17-68%209%2018-29L9%2099l22-30Z'%20fill='%23ffe5a0'/%3e%3cpath%20d='m18%2018%2019%209M6%2057l17%203m285-32%2019-9m-6%2076%2020%203'%20fill='none'%20stroke='%23fff5d5'%20stroke-width='4'%20stroke-linecap='round'/%3e%3c/svg%3e" alt="" aria-hidden="true">
+                <h2 id="energy-empty-title">Energy Empty</h2>
+              </div>
+              <div class="energy-empty-action">
+                <div id="energy-empty-boost"></div>
+                <button id="rest-energy" class="rest-button" type="button" aria-label="Rest">
+                  <svg viewBox="0 0 90 60" aria-hidden="true" focusable="false" fill="none" stroke="#142b40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m8 48 18-4 19 3 19-4 18 5" stroke="#fff9df" stroke-width="9"/>
+                    <path d="m27 37 19-7 11 8 15-6" stroke="#142b40" stroke-width="16"/>
+                    <path d="m27 37 19-7 11 8 15-6" stroke="#78e5ef" stroke-width="9"/>
+                    <circle cx="19" cy="31" r="9" fill="#ffda54"/>
+                    <path d="m12 30 11 2m12 4 9 10 10-1"/>
+                    <path d="m57 8 10-1-8 12 11-1m4-15 8-1-6 10 8-1" stroke="#fff9df" stroke-width="3"/>
+                  </svg>
+                  <span>Rest</span>
+                </button>
+              </div>
+            </section>
+            <div id="energy-empty-announcement" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+            <div id="event-message" class="event-message" aria-hidden="true" hidden>
+              <div id="event-flight" class="event-flight">
+                <strong id="event-headline" class="visually-hidden"></strong>
+                <div id="event-graphic" class="event-graphic"></div>
+                <p id="event-detail" class="event-detail"></p>
+              </div>
+            </div>
+            <div id="event-announcement" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+            <div id="crash-panel" class="crash-panel" hidden>
+              <button id="reset-skier" class="reset-button" type="button" aria-label="Reset skier"><span aria-hidden="true">↻</span>Reset</button>
+            </div>
+            <div id="out-of-bounds" class="lift-exit-controls out-of-bounds" hidden>
+              <p role="alert"><strong>Out of bounds</strong><br>You descended below the ski lift base.</p>
+              <button id="reset-to-lift" class="primary-button" type="button">Reset to lift base</button>
+            </div>
+            <div id="dialogue" class="friend-dialogue" aria-hidden="true" hidden>
+              <div id="friend-flight" class="friend-flight">
+                <img id="friend-portrait" class="friend-portrait" alt="">
+                <div class="friend-head"><img id="friend-headshot" alt=""></div>
+                <div class="friend-bubble">
+                  <strong id="friend-name" class="friend-name"></strong>
+                  <p id="friend-words"></p>
+                </div>
+              </div>
+            </div>
+            <div id="friend-announcement" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+            <div id="peak-targets" class="peak-targets" role="group" aria-label="Visible mountain peaks" hidden></div>
+            <div id="peak-label" class="peak-label" role="status" hidden></div>
+            <div id="restaurant-panel" class="restaurant-panel" role="group" aria-label="La Creusaz balcony" hidden>
+              <p id="restaurant-status" class="visually-hidden" role="status">Take in the view of Mont Blanc.</p>
+              <p id="restaurant-look-hint" class="visually-hidden">Drag to look around. Hover over a peak to see its name.</p>
+              <button id="sip-wine" class="restaurant-action illustrated-action" type="button" aria-label="Sip white wine" title="Sip white wine">Sip white wine</button>
+              <button id="return-to-ski" class="restaurant-action illustrated-action" type="button" aria-label="Return to downhill skiing" title="Return to downhill skiing">Return to ski</button>
+              <button id="touring-from-restaurant" class="restaurant-action illustrated-action" type="button" aria-label="Start uphill ski touring" title="Start uphill ski touring">Transition to touring skis</button>
+            </div>
+            <section id="touring-panel" class="touring-panel" aria-label="Player ski touring" hidden>
+              <p id="touring-status" role="status" aria-live="polite"></p>
+              <div id="touring-rhythm">
+                <div id="touring-headline" class="touring-headline" aria-hidden="true">Get in Sync</div>
+                <div class="touring-progress" aria-hidden="true"><div id="touring-progress-fill"></div></div>
+                <span id="touring-beat" class="visually-hidden" aria-label="Step beat" role="progressbar" aria-valuemin="0" aria-valuemax="100"></span>
+                <label class="visually-hidden" for="touring-meter">Rhythm</label>
+                <meter class="visually-hidden" id="touring-meter" min="0" max="100" value="0">0%</meter>
+                <p id="touring-feedback" class="visually-hidden" role="status" aria-live="polite">Either side first: raise one leg, lower the other</p>
+              </div>
+            </section>
+            <div class="pause-veil" id="pause-veil" hidden><span>Paused</span><button class="primary-button" id="resume">Resume</button></div>
+            <div id="lift-actions" class="lift-actions" role="group" aria-label="Lift-base choices" hidden>
+              <button id="touring-from-lift" class="illustrated-action" type="button" aria-label="Transition to touring skis" title="Transition to touring skis" hidden>Transition to touring skis</button>
+              <button id="main-action" class="illustrated-action" type="button" aria-label="Ride the lift" title="Ride the lift" hidden>Ride the lift</button>
+            </div>
+            <div class="keyboard-controls" role="group" aria-label="Ski controls">
+              <div class="steer-controls"><button class="key-button" data-control="left" aria-label="Hold to steer left">←</button><button class="key-button" data-control="right" aria-label="Hold to steer right">→</button><span>Steer</span></div>
+              <div class="speed-controls"><button class="key-button" data-control="accelerate" aria-label="Hold forward to push below 30 km/h; tuck at or above 30 km/h only grounded on piste within 60 degrees of local downhill, with no active stroke" title="Hold forward: eligible pushes below 30 km/h cost up to 10% energy each; tuck at or above 30 km/h only grounded on piste within 60 degrees of actual local downhill, after the stroke finishes">↑</button><span>Push / tuck</span></div>
+              <div class="brake-controls"><button class="key-button" data-control="brake" aria-label="Hold to brake only with resolved steering within 0.10 of neutral" title="Brake only when absolute resolved steering is at most 0.10; committed turns cannot brake">↓</button><span>Brake</span></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <dialog id="achievements" aria-labelledby="achievements-title">
+      <button class="dialog-close utility-button" id="achievements-close" type="button" aria-label="Close achievements">×</button>
+      <p class="achievement-eyebrow">THE MOUNTAIN COLLECTION</p>
+      <h2 id="achievements-title">Earn your turns.</h2>
+      <div class="achievement-collection-meta">
+        <p id="achievements-summary">0 / 12 earned</p>
+        <span>Twelve challenges. One mountain.</span>
+      </div>
+      <p class="achievement-hint">Hover, focus, or press and hold a badge to explore.</p>
+      <ul id="achievements-list" class="achievements-list"></ul>
+      <p id="achievement-storage-status" role="status">Your collection stays in this browser, even when you restart an outing.</p>
+      <div id="achievement-details" class="achievement-details" popover="auto" role="tooltip"></div>
+    </dialog>
+    <dialog id="help">
+      <button class="dialog-close utility-button" id="help-close" aria-label="Close instructions">×</button>
+      <h2>How to play</h2>
+      <p>You're the skier in orange, labeled <strong>You</strong> on the map. You start stopped on the summit piste facing northwest toward Col de Golette, with the lift behind you. Hold forward on the direction pad or Up / W to push with poles. Your first left/right steering input also starts one normal pole push to get moving. Follow the piste marker onto Eau Neuve or Les Perrons without a separate exit selection. Switch to Route or Resort anytime without stopping your run.</p>
+      <ol>
+        <li><strong>Steer.</strong> Hold ← / → or A / D to carve freely across the terrain. Leave the marked pistes and join other runs wherever the terrain allows: there is no route lock or automatic turn at intersections. Release to flatten your skis and keep your heading; press the opposite direction for the next carve. Gravity accelerates you downhill, while snow resistance, drag, skidding and braking slow you. Uphill resistance scrubs more speed on steeper climbs. Hold the narrow top target on the right direction pad, ↑ or W: on skis below 30 km/h, forward repeats eligible normal pole strokes, including from a standstill, costing up to 10% energy per stroke. At or above 30 km/h, tuck reduces drag only while grounded on piste and facing within 60 degrees of the actual local downhill direction, with a 90 km/h limit. Powder, uphill, wider cross-slope traverses, flat ground without a downhill direction and flight cannot tuck. Pushing and tucking never mix: the skier stays untucked through the whole stroke, even if speed crosses 30 km/h. Your skier plants both poles, pushes backward, and recovers before another stroke or tuck can begin. Low-speed pushes keep their existing terrain and heading rules; the downhill/piste rule restricts only tuck. Release forward to stop requesting strokes; an active stroke finishes normally. Hold the narrow bottom target, ↓ or S to brake, only when absolute resolved steering is at most 0.10 (near neutral). Effective braking prevents new strokes and their boost; an ineligible brake request does not block pushing or tuck. Keyboard and hold buttons obey the same physics restrictions. Held requests resume if eligibility returns.</li>
+        <li><strong>Keep it mellow.</strong> Hit a tree, rock, pole, lift support, or hut and you'll take a tumbling ragdoll wipeout. After the tumble, choose Reset skier to stand back up at the center of the nearest piste at your crash elevation. Your run progress and energy are kept. If you're above or below every mapped piste, restart the outing from the menu instead.</li>
+        <li><strong>Turn with the snow.</strong> Skis carve on the piste and make quicker, linked turns in powder. On steep powder, a fresh strong steering press or reversal prepares one compact hop, even from a standstill. Release before takeoff or brake to cancel. Holding does not repeat hops, and requests during flight or landing absorption are not queued. Release and press again, or reverse after landing absorption, for the next hop. Gentle steering or entering a steep face with steering already held keeps the turn grounded. No extra jump button is needed.</li>
+        <li><strong>Take the scenic way up.</strong> Reach the mid-mountain chairlift station to complete a run and choose Ride the lift. Close switches to a first-person seat beside a friend during the 10-second ride. Back at the summit, you face Col de Golette again, stopped on the snow with the lift behind you and ordinary skiing controls. The Swiss-style piste marker points left to Eau Neuve and right to Les Perrons; the first steering input with the usual keys, buttons, or direction thumb pad also starts a normal pole push, or you can hold forward to push first. Your heading, camera, and scenery stay continuous as you start. The radar's white square marks the station, and its distance is direct, not a prescribed ski route. Elevations below the lift base are out of bounds: your skier stops and a Reset to lift base button returns you to the station without counting a completed run.</li>
+        <li><strong>Refuel.</strong> Energy drains by actual ground distance; a full meter covers about 6.35 km. Pole pushes cost up to 10 percentage points: any positive energy allows one final full stroke, using the remainder without going below zero. After that stroke finishes at zero, choose Velo Boost or Rest. Rest lets the skier collapse into the snow while energy refills to 25% over 5 seconds, then gets up automatically. Stop inside the La Creusaz entrance circle for half a second to sit on the balcony, once per run. Each completed white-wine sip restores 25 percentage points, up to 100%. Gregor joins your table if he was waiting there. Drag or use focused arrow keys to look around; hover over a visible peak or tap it on touch to see its name. Tab to a peak for keyboard identification. Return to ski whenever you like; leaving early does not restore unused energy. Velo Boost is available outside the balcony, with three full boosts per local calendar day.</li>
+        <li><strong>Tour uphill on skis.</strong> At La Creusaz or the lift base, choose Transition to touring skis instead of returning downhill or riding the lift. Follow the visible beat with both thumbs: left up / right down, then left down / right up. Keyboard: W + L, then S + O. Fill the rhythm meter to start two automatic scenic climbing views; holding or repeating a pair does not count. During ascent, drag, hold arrow keys, or use the left pad to pan a little. Touring charges energy for the full route; at zero, rest for 5 active seconds and resume with 25%. Pause freezes the rhythm, climb and rest. At the summit, downhill skis and Chase return automatically.</li>
+      </ol>
+      <p>Julle, Olof, Gregor, and Noah are <strong>simulated friends</strong>, not real online players. Get close on the snow to hear their phrases. Gregor spends most of his time at La Creusaz. Terrain heights come from swisstopo and pistes/lifts from OpenStreetMap. The gondola, Luisin lift, and beginner conveyor are shown but cannot be boarded yet.</p>
+      <details>
+        <summary>Mapped piste segment lengths</summary>
+        <p>Estimated ground distances, including elevation, along the saved mapped lines. Separate segments with the same name are not necessarily a single connected run. Playable circuits include explicitly modeled game transfers where mapping is disconnected.</p>
+        <ul id="piste-lengths"></ul>
+      </details>
+      <p class="help-small">Mapped blue, red and black pistes are landmarks, not movement corridors. The HUD identifies nearby pistes or off-piste terrain and shows your actual ground distance and elevation loss. Skiing uses real ground meters per second without time compression. Travel stops at the edge of the bundled elevation coverage. Dashed transfers, snow, trees, rocks, cable clearance, and weather are illustrative. This is not a navigation map or live resort report.</p>
+      <p class="help-small">Escape pauses or resumes, including recovery time, or closes an open menu first. Hold forward to repeat pole pushes while eligible below 30 km/h; each costs up to 10% energy. Skiing continues when you switch tabs or windows; held controls are released. Restart resets your run count and energy, but not your remaining Velo boosts, recorded statistics, or achievements. Refresh restores all three Velo boosts; their allowance stays only in page memory and is never saved. Open Statistics in the menu for lifetime totals and outing history. Open the gold reward medal in the header to explore all twelve achievement badges. Hover, focus, or press and hold a badge for details; tapping also works. Closing the collection restores your previous pause state. Statistics, achievement unlocks, and cumulative achievement progress stay in this browser only, with no sharing or syncing. Reload starts a fresh outing at the summit; in-progress achievement runs and streaks reset on reload or restart.</p>
+      <p class="help-small" id="thumb-help">Open the camera icon to choose Resort for the whole mountain, Route for the upper mountain, or Chase for third-person skiing with a camera following your actual heading. Use both thumbs together: the left pad controls the camera; the right pad carves left / right. Its narrow top target requests faster (push / tuck), and its narrow bottom target requests brake. Reach at least 75% of the thumb's travel upward or downward and stay within 25% sideways. Travel is normalized to a radius of 30% of the pad size, not its outer edge; dragging beyond that radius clamps to the same circular limit and can still reach a speed target. Outside these targets, including ordinary diagonals, touch only steers: no push, tuck or brake. Release to return to neutral. Forward repeats eligible pole strokes below 30 km/h; each costs up to 10% energy. At or above 30 km/h, tuck requires grounded skis on piste, facing within 60 degrees of actual local downhill, with no active stroke. Low-speed push terrain and heading rules are unchanged. Brake requires absolute resolved steering at most 0.10. Keyboard and hold buttons share these physics restrictions: Left / Right or A / D carve, Up / W pushes or tucks, Down / S requests brake. Keyboard steering plus forward can still request eligible pole pushes. The speed targets disappear during touring rhythm, when the pads control paired hand gestures instead. The camera pad also works on the lift and pans the map in Route and Resort. Blue and orange poles mark the piste edges. Chase needs WebGL / hardware acceleration. Drag the map to pan in Resort and Route, or focus it and use arrow keys (A / D still steer). Select the current map view again to recenter. Switching views never stops your run. Camera controls also work while paused. Restart returns to a stopped skier on the summit piste in Chase.</p>
+      <footer>Source: Federal Office of Topography swisstopo · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors (ODbL)</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Panorama: Mapzen / Copernicus EU-DEM / USGS SRTM</a><p>Illustrative snow and vegetation · Not for navigation.</p></footer>
+      <button id="help-done" class="primary-button">Close</button>
+    </dialog>
+    <dialog id="statistics" aria-labelledby="statistics-title">
+      <button class="dialog-close utility-button" id="statistics-close" aria-label="Close statistics">×</button>
+      <h2 id="statistics-title">Statistics</h2>
+      <p id="statistics-status" role="status">Saved only in this browser, never shared or synced. Clearing this site's browser data deletes the history. Every reload or restart begins a fresh outing; previous statistics are kept.</p>
+      <h3>Lifetime totals</h3>
+      <dl id="statistics-totals" class="statistics-values"></dl>
+      <h3>Outing history</h3>
+      <div id="statistics-history"></div>
+      <button id="statistics-done" class="primary-button">Close</button>
+    </dialog>
+    <noscript><div class="fatal-error">This little mountain needs JavaScript. Enable it and reload to ski.</div></noscript>
+  </body>
+</html>
