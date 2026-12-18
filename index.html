@@ -9,7 +9,7 @@
     <link rel="icon" type="image/png" href="/telemarecottes/favicon.png" />
     <link rel="preload" href="/telemarecottes/fonts/pacifico.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="/telemarecottes/splash-alpenglow.webp" as="image" fetchpriority="high" />
-    <script type="module" crossorigin src="/telemarecottes/assets/index-DqyGrZX8.js"></script>
+    <script type="module" crossorigin src="/telemarecottes/assets/index-BJwN48UO.js"></script>
     <link rel="stylesheet" crossorigin href="/telemarecottes/assets/index-BxMYAGvv.css">
   </head>
   <body class="splash-active">
@@ -63,8 +63,8 @@
           <button class="utility-button rewards-button" id="achievements-open" type="button" aria-label="Achievements" aria-haspopup="dialog" aria-controls="achievements" title="Achievements">
             <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path class="reward-ribbon" d="m10 19-3 10 6-2 3 3 3-10m3-1 3 10-6-2-3 3" stroke-linejoin="round"/><circle class="reward-seal" cx="16" cy="13" r="10"/><path d="m16 6 2 4 4.5.7-3.2 3.2.7 4.5-4-2.1-4 2.1.7-4.5-3.2-3.2L14 10l2-4Z" fill="currentColor" stroke="none"/><path d="m27 2 .8 2.2L30 5l-2.2.8L27 8l-.8-2.2L24 5l2.2-.8L27 2Z" fill="currentColor" stroke="none"/></svg>
           </button>
-          <button class="utility-button rider-button" id="rider-open" type="button" aria-label="Choose your ride" aria-haspopup="dialog" aria-controls="rider" title="Choose your ride">
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 24 6-17q1-3 3-2t1 4L10 26q-1 2-3 1t-1-3Zm6 2 6-17q1-3 3-2t1 4l-6 17"/><rect x="22" y="3" width="6" height="26" rx="3" transform="rotate(15 25 16)"/><path d="m9 18 5 2m10-8 3 1m-5 7 3 1"/></svg>
+          <button class="utility-button rider-button" id="rider-open" type="button" aria-label="Choose your rider" aria-haspopup="dialog" aria-controls="rider" title="Choose your rider">
+            <img id="rider-current-face" alt="" />
           </button>
           <details id="camera-menu" class="header-menu">
             <summary id="camera-toggle" class="utility-button" aria-label="Camera view: Chase" title="Camera view: Chase">
@@ -86,7 +86,7 @@
               <button id="statistics-open" type="button">Statistics</button>
               <button id="restart" type="button">Restart outing</button>
               <details class="friends-panel">
-                <summary>Crew <span>5 simulated riders</span></summary>
+                <summary>Crew <span id="friends-count"></span></summary>
                 <div class="friends-roster" id="friends-roster"></div>
                 <p class="menu-note">Local simulation, not online players.</p>
               </details>
@@ -246,16 +246,9 @@
       </main>
     </div>
     <dialog id="rider" aria-labelledby="rider-title">
-      <button class="dialog-close utility-button" id="rider-close" type="button" aria-label="Close ride picker">×</button>
-      <h2 id="rider-title">Choose your ride</h2>
-      <div class="rider-choices">
-        <button id="ride-skis" class="rider-choice" type="button" aria-label="Continue on skis" aria-pressed="true" title="Continue on skis">
-          <svg viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(18 48 48)" stroke="#eff5ed" stroke-width="3"><path d="M25 14q0-9 5-9t5 9v67q0 8-5 8t-5-8Z" fill="#67e9ed"/><path d="M50 14q0-9 5-9t5 9v67q0 8-5 8t-5-8Z" fill="#67e9ed"/><path d="M24 49h12m-12 8h12m13-8h12m-12 8h12" stroke="#142b40" stroke-width="5"/><path d="m72 12 3 69m-8-4 14-1" stroke="#f6d580"/></g></svg>
-        </button>
-        <button id="ride-snowboard" class="rider-choice" type="button" aria-label="Ride a snowboard and restart at summit" aria-pressed="false" title="Ride a snowboard and restart at summit">
-          <svg viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(23 48 48)"><rect x="33" y="5" width="30" height="86" rx="15" fill="#f3a268" stroke="#eff5ed" stroke-width="3"/><path d="m35 18 26 12M35 64l26 12" stroke="#f6d580" stroke-width="4"/><path d="m39 36 17 4-2 9-17-4Zm3 22 17-4 2 9-17 4Z" fill="#142b40" stroke="#eff5ed" stroke-width="2"/></g></svg>
-        </button>
-      </div>
+      <button class="dialog-close utility-button" id="rider-close" type="button" aria-label="Close rider picker">×</button>
+      <h2 id="rider-title">Choose your rider</h2>
+      <div class="rider-choices"></div>
       <p class="visually-hidden" id="rider-storage-status" role="status" aria-live="polite"></p>
     </dialog>
 
@@ -275,7 +268,7 @@
     <dialog id="help">
       <button class="dialog-close utility-button" id="help-close" aria-label="Close instructions">×</button>
       <h2>How to play</h2>
-      <p>You're the rider in orange, labeled <strong>You</strong> on the map. Choose skis or a snowboard using the equipment icon beside Achievements. Tapping different equipment starts a fresh, stopped summit outing; tapping your current equipment simply resumes. Your choice is remembered in this browser. You start facing northwest toward Col de Golette, with the lift behind you. Follow the piste marker onto Eau Neuve or Les Perrons without a separate exit selection. Switch to Route or Resort anytime without stopping your run.</p>
+      <p>You ride as your selected friend. Choose another rider using the face icon beside Achievements. Choosing a different rider starts a fresh, stopped summit outing; choosing your current rider simply resumes. Your choice is remembered in this browser. You start facing northwest toward Col de Golette, with the lift behind you. Follow the piste marker onto Eau Neuve or Les Perrons without a separate exit selection. Switch to Route or Resort anytime without stopping your run.</p>
       <ol>
         <li data-equipment-help="ski"><strong>Steer on skis.</strong> Hold ← / → or A / D to carve freely across the terrain. Leave the marked pistes and join other runs wherever the terrain allows: there is no route lock or automatic turn at intersections. Release to flatten your skis and keep your heading; press the opposite direction for the next carve. Gravity accelerates you downhill, while snow resistance, drag, skidding and braking slow you. Uphill resistance scrubs more speed on steeper climbs. Hold the narrow top target on the right direction pad, ↑ or W: on skis below 30 km/h, forward repeats eligible normal pole strokes, including from a standstill, costing up to 10% energy per stroke. At or above 30 km/h, tuck reduces drag only while grounded on piste and facing within 60 degrees of the actual local downhill direction, with a 90 km/h limit. Powder, uphill, wider cross-slope traverses, flat ground without a downhill direction and flight cannot tuck. Pushing and tucking never mix: the skier stays untucked through the whole stroke, even if speed crosses 30 km/h. Your skier plants both poles, pushes backward, and recovers before another stroke or tuck can begin. Low-speed pushes keep their existing terrain and heading rules; the downhill/piste rule restricts only tuck. Release forward to stop requesting strokes; an active stroke finishes normally. Hold the narrow bottom target, ↓ or S to brake, only when absolute resolved steering is at most 0.10 (near neutral). Effective braking prevents new strokes and their boost; an ineligible brake request does not block pushing or tuck. Keyboard and hold buttons obey the same physics restrictions. Held requests resume if eligibility returns.</li>
         <li data-equipment-help="snowboard" hidden><strong>Steer on a snowboard.</strong> Hold ← / → or A / D, or move the right thumb pad sideways, to carve. Hold ↑ / W or the narrow top target to penguin walk below 6 km/h with both feet strapped in, costing up to 3% energy per cycle. When faster, hold forward to crouch low and reduce drag while grounded downhill on piste. The board has no poles. Hold ↓ / S or the narrow bottom target to brake with near-neutral steering. Ordinary diagonals only steer. There are no extra trick or jump controls. Tour temporarily fits touring skis; your snowboard returns after a successful summit arrival.</li>
